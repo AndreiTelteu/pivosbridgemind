@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="AIOS by Piv OS: a private Linux workspace where an AI agent can help run real business work."
+    />
+    <title>AIOS | Piv OS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="dist/output.css" />
+    <link rel="stylesheet" href="css/extras.css" />
+  </head>
+  <body class="overflow-x-hidden">
+    <div class="noise-layer fixed inset-0 z-50"></div>
+    <header
+      class="sticky top-0 z-40 border-b border-white/10 bg-void-950/75 backdrop-blur-xl"
+    >
+      <div
+        class="mx-auto flex h-18 max-w-7xl items-center justify-between px-5 py-3 lg:px-8"
+      >
+        <a
+          class="flex items-center gap-3"
+          href="index.html"
+          aria-label="Piv OS home"
+          ><span class="brand-mark"
+            ><svg viewBox="0 0 24 24" fill="none">
+              <path
+                d="M6 5.5h7.2a4.3 4.3 0 1 1 0 8.6H9.4"
+                stroke="white"
+                stroke-width="2.3"
+                stroke-linecap="round"
+              />
+              <path
+                d="M9.4 14.1V19"
+                stroke="#67e8f9"
+                stroke-width="2.3"
+                stroke-linecap="round"
+              /></svg></span
+          ><span
+            class="font-display text-xl font-bold tracking-tight text-white"
+            >Piv <span class="text-plasma-300">OS</span></span
+          ></a
+        >
+        <nav
+          class="hidden items-center gap-5 xl:gap-6 lg:flex"
+          aria-label="Primary navigation"
+        >
+          <a class="nav-link" href="index.html" data-i18n="nav.home">Home</a
+          ><a class="nav-link" href="features.html" data-i18n="nav.features"
+            >Features</a
+          ><a
+            class="nav-link nav-link-active"
+            href="aios.html"
+            data-i18n="nav.aios"
+            >AIOS</a
+          ><a class="nav-link" href="suite.html" data-i18n="nav.suite">Suite</a
+          ><a class="nav-link" href="business.html" data-i18n="nav.business"
+            >Business</a
+          ><a class="nav-link" href="growth.html" data-i18n="nav.growth"
+            >Growth</a
+          ><a class="nav-link" href="pricing.html" data-i18n="nav.pricing"
+            >Pricing</a
+          ><a class="nav-link" href="about.html" data-i18n="nav.about">About</a
+          ><a class="nav-link" href="contact.html" data-i18n="nav.contact"
+            >Contact</a
+          >
+        </nav>
+        <div class="flex items-center gap-1">
+          <button type="button"
+            class="lang-btn lang-btn-active"
+            data-language="en"
+            aria-pressed="true"
+          >
+            EN</button
+          ><span class="text-white/20">|</span
+          ><button type="button" class="lang-btn" data-language="ro" aria-pressed="false">
+            RO</button
+          ><button type="button"
+            class="ml-3 grid h-10 w-10 place-items-center rounded-lg border border-white/10 text-white lg:hidden"
+            data-menu-toggle
+            aria-expanded="false"
+            data-i18n-aria-label="nav.menu"
+            aria-label="Open menu"
+          >
+            <svg
+              aria-hidden="true"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+            >
+              <path
+                d="M4 7h16M4 12h16M4 17h16"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <nav
+        class="hidden border-t border-white/10 px-5 py-5 lg:hidden"
+        data-mobile-menu
+        aria-label="Mobile navigation"
+      >
+        <div class="grid gap-4">
+          <a class="nav-link" href="index.html" data-i18n="nav.home">Home</a
+          ><a class="nav-link" href="features.html" data-i18n="nav.features"
+            >Features</a
+          ><a class="nav-link" href="suite.html" data-i18n="nav.suite">Suite</a
+          ><a class="nav-link" href="business.html" data-i18n="nav.business"
+            >Business</a
+          ><a class="nav-link" href="contact.html" data-i18n="nav.contact"
+            >Contact</a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section
+        class="relative isolate overflow-hidden border-b border-white/10 bg-aurora"
+      >
+        <div
+          class="absolute inset-0 bg-cosmic-grid bg-grid [mask-image:linear-gradient(to_bottom,black,transparent)]"
+        ></div>
+        <div
+          class="mx-auto grid min-h-[680px] max-w-7xl items-center gap-12 px-5 py-20 lg:grid-cols-2 lg:px-8 lg:py-28"
+        >
+          <div class="relative z-10" data-reveal>
+            <p class="section-kicker mb-5" data-i18n="aios.eyebrow">AIOS</p>
+            <h1
+              class="font-display text-5xl font-bold leading-[0.98] tracking-tight text-white sm:text-6xl"
+              data-i18n="aios.title"
+            >
+              The workspace where your AI can do the work.
+            </h1>
+            <p
+              class="mt-7 max-w-xl text-lg leading-relaxed text-nebula-100/70"
+              data-i18n="aios.lead"
+            >
+              AIOS is a private Linux environment with the tools your business
+              already recognizes, plus an AI agent able to operate them with
+              you.
+            </p>
+            <a class="btn-primary mt-9" href="contact.html" data-i18n="aios.cta"
+              >Discover AIOS</a
+            >
+          </div>
+          <div class="relative mx-auto w-full max-w-xl" data-reveal>
+            <div
+              class="absolute -inset-10 rounded-full bg-nebula-500/20 blur-3xl"
+            ></div>
+            <div class="cosmic-ring absolute -inset-6 animate-pulse-glow"></div>
+            <div class="glass-panel relative overflow-hidden p-3 shadow-glow">
+              <div
+                class="flex items-center gap-2 border-b border-white/10 px-3 py-3"
+              >
+                <span class="h-2.5 w-2.5 rounded-full bg-ember-400"></span
+                ><span class="h-2.5 w-2.5 rounded-full bg-amber-300"></span
+                ><span class="h-2.5 w-2.5 rounded-full bg-plasma-400"></span
+                ><span class="ml-3 font-mono text-[10px] text-nebula-100/45"
+                  >piv://workspace</span
+                >
+              </div>
+              <div class="grid min-h-[330px] grid-cols-[72px_1fr] gap-3 p-3">
+                <div
+                  class="rounded-lg border border-white/5 bg-white/[0.03]"
+                ></div>
+                <div class="space-y-3">
+                  <div class="h-9 w-2/5 rounded-lg bg-white/[0.08]"></div>
+                  <div
+                    class="rounded-xl border border-plasma-400/20 bg-plasma-400/[0.07] p-4"
+                  >
+                    <div class="h-2 w-4/5 rounded bg-plasma-300/50"></div>
+                    <div class="mt-3 h-2 w-full rounded bg-white/10"></div>
+                    <div class="mt-2 h-2 w-2/3 rounded bg-white/10"></div>
+                  </div>
+                  <div
+                    class="ml-auto w-4/5 rounded-xl border border-nebula-400/20 bg-nebula-400/[0.08] p-4"
+                  >
+                    <div class="h-2 w-full rounded bg-nebula-200/40"></div>
+                    <div class="mt-2 h-2 w-3/5 rounded bg-white/10"></div>
+                  </div>
+                  <div class="flex gap-2">
+                    <div class="h-8 flex-1 rounded-lg bg-white/[0.06]"></div>
+                    <div class="h-8 w-8 rounded-lg bg-plasma-400/70"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mx-auto max-w-7xl px-5 py-24 lg:px-8">
+        <div class="max-w-2xl" data-reveal>
+          <p class="section-kicker mb-4" data-i18n="common.available">
+            Available from day one
+          </p>
+          <h2 class="section-title" data-i18n="cap.aios.title">
+            AIOS: work, with an agent beside you
+          </h2>
+          <p class="section-lead mt-5" data-i18n="cap.aios.desc">
+            A private Linux workspace where an AI agent can use the browser,
+            files, and familiar apps to complete real tasks.
+          </p>
+        </div>
+        <div class="mt-14 grid gap-5 md:grid-cols-3">
+          <article class="glass-panel p-7" data-reveal>
+            <div class="mb-8 h-1 w-12 bg-plasma-400"></div>
+            <p class="font-mono text-xs text-plasma-300">01</p>
+            <h3
+              class="mt-3 font-display text-xl font-bold text-white"
+              data-i18n="cap.inbox.title"
+            >
+              An inbox that thinks with you
+            </h3>
+            <p
+              class="mt-3 leading-relaxed text-nebula-100/65"
+              data-i18n="cap.inbox.desc"
+            >
+              See what matters first, get the summary, and act on email without
+              losing the thread.
+            </p>
+          </article>
+          <article class="glass-panel p-7" data-reveal>
+            <div class="mb-8 h-1 w-12 bg-nebula-400"></div>
+            <p class="font-mono text-xs text-nebula-300">02</p>
+            <h3
+              class="mt-3 font-display text-xl font-bold text-white"
+              data-i18n="cap.reports.title"
+            >
+              Answers on schedule
+            </h3>
+            <p
+              class="mt-3 leading-relaxed text-nebula-100/65"
+              data-i18n="cap.reports.desc"
+            >
+              Ask for a report now or receive it on schedule. Piv OS connects
+              the dots across your business data.
+            </p>
+          </article>
+          <article class="glass-panel p-7" data-reveal>
+            <div class="mb-8 h-1 w-12 bg-ember-400"></div>
+            <p class="font-mono text-xs text-ember-400">03</p>
+            <h3
+              class="mt-3 font-display text-xl font-bold text-white"
+              data-i18n="cap.contracts.title"
+            >
+              Contracts that close the loop
+            </h3>
+            <p
+              class="mt-3 leading-relaxed text-nebula-100/65"
+              data-i18n="cap.contracts.desc"
+            >
+              Create templates, prepare final agreements, and collect secure
+              browser signatures with proof.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="border-y border-white/10 bg-white/[0.025]">
+        <div class="mx-auto max-w-7xl px-5 py-24 lg:px-8">
+          <div
+            class="glass-panel relative overflow-hidden px-7 py-12 text-center sm:px-12"
+          >
+            <div class="absolute inset-0 bg-aurora opacity-50"></div>
+            <div class="relative">
+              <p class="section-kicker" data-i18n="aios.eyebrow">AIOS</p>
+              <h2
+                class="mx-auto mt-4 max-w-3xl font-display text-3xl font-bold tracking-tight text-white sm:text-5xl"
+                data-i18n="aios.title"
+              >
+                The workspace where your AI can do the work.
+              </h2>
+              <a
+                class="btn-primary mt-8"
+                href="contact.html"
+                data-i18n="common.start"
+                >Start a conversation</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="border-t border-white/10">
+      <div class="mx-auto max-w-7xl px-5 py-12 lg:px-8">
+        <div class="flex flex-col justify-between gap-8 sm:flex-row">
+          <div>
+            <a class="flex items-center gap-3" href="index.html"
+              ><span class="brand-mark"
+                ><svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M6 5.5h7.2a4.3 4.3 0 1 1 0 8.6H9.4"
+                    stroke="white"
+                    stroke-width="2.3"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M9.4 14.1V19"
+                    stroke="#67e8f9"
+                    stroke-width="2.3"
+                    stroke-linecap="round"
+                  /></svg></span
+              ><span class="font-display text-xl font-bold text-white"
+                >Piv <span class="text-plasma-300">OS</span></span
+              ></a
+            >
+            <p
+              class="mt-4 max-w-xs text-sm text-nebula-100/55"
+              data-i18n="footer.tagline"
+            >
+              The AI operating system for ambitious businesses.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-x-6 gap-y-3 text-sm">
+            <a class="nav-link" href="features.html" data-i18n="nav.features"
+              >Features</a
+            ><a class="nav-link" href="pricing.html" data-i18n="nav.pricing"
+              >Pricing</a
+            ><a class="nav-link" href="about.html" data-i18n="nav.about"
+              >About</a
+            ><a class="nav-link" href="contact.html" data-i18n="nav.contact"
+              >Contact</a
+            >
+          </div>
+        </div>
+        <div
+          class="mt-12 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs text-nebula-100/40 sm:flex-row sm:justify-between"
+        >
+          <p>
+            © 2026 Piv OS.
+            <span data-i18n="footer.rights">All rights reserved.</span>
+          </p>
+          <p data-i18n="footer.made">
+            Built in Europe for business that moves.
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
