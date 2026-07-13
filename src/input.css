@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-void-950 text-nebula-50 font-body antialiased;
+  }
+
+  ::selection {
+    @apply bg-nebula-500/40 text-white;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-nebula-500 to-plasma-500 px-6 py-3 text-sm font-semibold text-white shadow-glow transition duration-300 hover:scale-[1.02] hover:shadow-glow-cyan focus:outline-none focus-visible:ring-2 focus-visible:ring-plasma-400 focus-visible:ring-offset-2 focus-visible:ring-offset-void-950;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/5 px-6 py-3 text-sm font-semibold text-nebula-50 backdrop-blur-md transition duration-300 hover:border-plasma-400/50 hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-nebula-400 focus-visible:ring-offset-2 focus-visible:ring-offset-void-950;
+  }
+
+  .glass-panel {
+    @apply rounded-2xl border border-white/10 bg-white/[0.04] shadow-glass backdrop-blur-xl;
+  }
+
+  .section-kicker {
+    @apply font-mono text-xs font-medium uppercase tracking-[0.22em] text-plasma-400;
+  }
+
+  .section-title {
+    @apply font-display text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl;
+  }
+
+  .section-lead {
+    @apply max-w-2xl text-base leading-relaxed text-nebula-100/70 sm:text-lg;
+  }
+
+  .nav-link {
+    @apply text-sm font-medium text-nebula-100/70 transition hover:text-white;
+  }
+
+  .nav-link-active {
+    @apply text-white;
+  }
+
+  .lang-btn {
+    @apply rounded-md px-2 py-1 font-mono text-xs font-semibold uppercase tracking-wider text-nebula-100/50 transition hover:text-white;
+  }
+
+  .lang-btn-active {
+    @apply bg-white/10 text-plasma-300;
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "pivos-eu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Piv OS — AI operating system for small and medium businesses (pivos.eu)",
+  "scripts": {
+    "dev": "npx tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
+    "build": "npx tailwindcss -i ./src/input.css -o ./dist/output.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
