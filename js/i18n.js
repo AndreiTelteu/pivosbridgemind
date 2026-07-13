@@ -192,6 +192,15 @@ window.PivI18n = {
 };
 
 Object.assign(window.PivI18n.en, {
+  'home.console.request': 'What would you like to move forward today?',
+  'home.console.item1': 'Launch our new service page',
+  'home.console.item2': 'Prepare this week’s client summary',
+  'home.console.item3': 'Create professional email addresses for the team',
+  'home.console.status': 'Piv OS is ready',
+  'home.console.signal': 'System signal',
+  'home.console.signalValue': 'Connected and learning your business',
+  'home.value.eyebrow': 'A better way to run the work',
+  'home.value.title': 'Built for the person who keeps everything moving.',
   'home.value1.title': 'Built around your business',
   'home.value1.desc': 'Start from the work you need done, not from a list of technical tools.',
   'home.value2.title': 'One clear place to operate',
@@ -219,6 +228,7 @@ Object.assign(window.PivI18n.en, {
   'home.proof.name3': 'Founder',
   'home.proof.role3': 'Local business',
   'home.cta.title': 'Make your next move a connected one.',
+  'home.cta.eyebrow': 'Your next move starts here',
   'home.cta.lead': 'Start with the part of the business that needs more momentum today.',
   'features.page.eyebrow': 'What Piv OS can do',
   'features.page.title': 'A capable business partner, in one system.',
@@ -236,9 +246,21 @@ Object.assign(window.PivI18n.en, {
   'features.deep.chatbot': 'Give customers useful answers before they need to ask your team.',
   'features.deep.seo': 'Find, fix, and improve the search signals that help the right people discover you.',
   'features.deep.contracts': 'Move agreements from draft to signed proof without friction.'
+  , 'features.end.eyebrow': 'Start with the work that matters most',
+  'features.end.title': 'Build a system that grows with your ambition.',
+  'features.end.lead': 'Tell us what is holding the business back. We will identify the first useful capability together.'
 });
 
 Object.assign(window.PivI18n.ro, {
+  'home.console.request': 'Ce ai vrea să duci mai departe astăzi?',
+  'home.console.item1': 'Lansează pagina pentru noul nostru serviciu',
+  'home.console.item2': 'Pregătește rezumatul pentru clienți din această săptămână',
+  'home.console.item3': 'Creează adrese profesionale de email pentru echipă',
+  'home.console.status': 'Piv OS este pregătit',
+  'home.console.signal': 'Semnal de sistem',
+  'home.console.signalValue': 'Conectat și învață afacerea ta',
+  'home.value.eyebrow': 'O modalitate mai bună de a gestiona munca',
+  'home.value.title': 'Creat pentru persoana care menține totul în mișcare.',
   'home.value1.title': 'Construit în jurul afacerii tale',
   'home.value1.desc': 'Începe de la munca pe care trebuie să o faci, nu de la o listă de instrumente tehnice.',
   'home.value2.title': 'Un singur loc clar de lucru',
@@ -266,6 +288,7 @@ Object.assign(window.PivI18n.ro, {
   'home.proof.name3': 'Fondator',
   'home.proof.role3': 'Afacere locală',
   'home.cta.title': 'Fă din următoarea mișcare una conectată.',
+  'home.cta.eyebrow': 'Următoarea ta mișcare începe aici',
   'home.cta.lead': 'Începe cu partea afacerii care are nevoie astăzi de mai mult avânt.',
   'features.page.eyebrow': 'Ce poate face Piv OS',
   'features.page.title': 'Un partener de business capabil, într-un singur sistem.',
@@ -283,4 +306,7 @@ Object.assign(window.PivI18n.ro, {
   'features.deep.chatbot': 'Oferă clienților răspunsuri utile înainte să aibă nevoie de echipa ta.',
   'features.deep.seo': 'Găsește, corectează și îmbunătățește semnalele de căutare care îi ajută pe oamenii potriviți să te descopere.',
   'features.deep.contracts': 'Mută acordurile de la schiță la semnătură cu dovadă, fără fricțiune.'
+  , 'features.end.eyebrow': 'Începe cu munca ce contează cel mai mult',
+  'features.end.title': 'Construiește un sistem care crește odată cu ambiția ta.',
+  'features.end.lead': 'Spune-ne ce frânează afacerea. Vom identifica împreună prima capacitate utilă.'
 });
